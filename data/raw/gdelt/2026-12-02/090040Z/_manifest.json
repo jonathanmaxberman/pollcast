@@ -1,0 +1,69 @@
+{
+  "source": "gdelt",
+  "fetched_at": "2026-12-02T09:00:40.653857+00:00",
+  "files": [
+    {
+      "file": "inflation__timelinevolraw.json",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=\"inflation\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinevolraw&format=json",
+      "bytes": 4079,
+      "sha256": "123d33d782e8970ba4377865160a5f80f9c9741ba02304f660e1f1197100685b",
+      "keyword": "inflation",
+      "mode": "timelinevolraw",
+      "country": "US"
+    },
+    {
+      "file": "immigration__timelinetone.json",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=\"immigration\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinetone&format=json",
+      "bytes": 3424,
+      "sha256": "fec27ce8091a2dd4ab277bb3a7157c72251042967b552343496eaf3470fda294",
+      "keyword": "immigration",
+      "mode": "timelinetone",
+      "country": "US"
+    },
+    {
+      "file": "crime__timelinetone.json",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=\"crime\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinetone&format=json",
+      "bytes": 3421,
+      "sha256": "a0db9fc2e0707511aaa854d48dcbf470c55b35771cebc913b3af0950f650e5af",
+      "keyword": "crime",
+      "mode": "timelinetone",
+      "country": "US"
+    },
+    {
+      "file": "gas-prices__timelinevolraw.json",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=\"gas prices\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinevolraw&format=json",
+      "bytes": 4055,
+      "sha256": "b2059b71d7b08d1bfc5e96287699c921238c283386dfb4fbf1a7f496e8d0a7ef",
+      "keyword": "gas prices",
+      "mode": "timelinevolraw",
+      "country": "US"
+    },
+    {
+      "file": "gas-prices__timelinetone.json",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=\"gas prices\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinetone&format=json",
+      "bytes": 3413,
+      "sha256": "a49cb9dcd5f3c3412e382421782aa582e96ccbd9f1cea67d21071a23d248d03c",
+      "keyword": "gas prices",
+      "mode": "timelinetone",
+      "country": "US"
+    },
+    {
+      "file": "unemployment__timelinetone.json",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=\"unemployment\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinetone&format=json",
+      "bytes": 3405,
+      "sha256": "f4b774ee200e9b27eaf52e78f1e9bbe7abe11db26c6c82d215005cf167a8edb4",
+      "keyword": "unemployment",
+      "mode": "timelinetone",
+      "country": "US"
+    }
+  ],
+  "failures": [
+    "'inflation' timelinetone: gdelt: failed to fetch https://api.gdeltproject.org/api/v2/doc/doc?query=\"inflation\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinetone&format=json: 429",
+    "'immigration' timelinevolraw: gdelt: failed to fetch https://api.gdeltproject.org/api/v2/doc/doc?query=\"immigration\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinevolraw&format=json: 429",
+    "'crime' timelinevolraw: gdelt: failed to fetch https://api.gdeltproject.org/api/v2/doc/doc?query=\"crime\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinevolraw&format=json: 429",
+    "'tariffs' timelinevolraw: gdelt: failed to fetch https://api.gdeltproject.org/api/v2/doc/doc?query=\"tariffs\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinevolraw&format=json: 429",
+    "'tariffs' timelinetone: gdelt: failed to fetch https://api.gdeltproject.org/api/v2/doc/doc?query=\"tariffs\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinetone&format=json: 429",
+    "'unemployment' timelinevolraw: gdelt: failed to fetch https://api.gdeltproject.org/api/v2/doc/doc?query=\"unemployment\" sourcecountry:US &startdatetime=20260904000000&enddatetime=20261202000000&maxrecords=250&mode=timelinevolraw&format=json: 429"
+  ],
+  "attribution": "News coverage data from the GDELT Project."
+}
